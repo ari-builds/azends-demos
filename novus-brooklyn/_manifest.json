@@ -1,0 +1,236 @@
+[
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/",
+    "raw": "index.html",
+    "status": 200,
+    "content_type": "text/html",
+    "size": 35010,
+    "local_path": "index.html",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrcdmhHkjko.woff2",
+    "raw": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrcdmhHkjko.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 23108,
+    "local_path": "remote/fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrcdmhHkjko.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwYGFWNOITddY4.woff2",
+    "raw": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwYGFWNOITddY4.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 14900,
+    "local_path": "remote/fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwYGFWNOITddY4.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwTGFWNOITddY4.woff2",
+    "raw": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwTGFWNOITddY4.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 7968,
+    "local_path": "remote/fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwTGFWNOITddY4.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrgdmhHkjkotbA.woff2",
+    "raw": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrgdmhHkjkotbA.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 7728,
+    "local_path": "remote/fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrgdmhHkjkotbA.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwSGFWNOITddY4.woff2",
+    "raw": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwSGFWNOITddY4.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 16540,
+    "local_path": "remote/fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwSGFWNOITddY4.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwRGFWNOITddY4.woff2",
+    "raw": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwRGFWNOITddY4.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 7252,
+    "local_path": "remote/fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwRGFWNOITddY4.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrodmhHkjkotbA.woff2",
+    "raw": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrodmhHkjkotbA.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 6204,
+    "local_path": "remote/fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrodmhHkjkotbA.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrkdmhHkjkotbA.woff2",
+    "raw": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrkdmhHkjkotbA.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 14712,
+    "local_path": "remote/fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrkdmhHkjkotbA.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwcGFWNOITd.woff2",
+    "raw": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwcGFWNOITd.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 29288,
+    "local_path": "remote/fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwcGFWNOITd.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFg08vz7MhEIVVeA.woff2",
+    "raw": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFg08vz7MhEIVVeA.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 5892,
+    "local_path": "remote/fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFg08vz7MhEIVVeA.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrMdmhHkjkotbA.woff2",
+    "raw": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrMdmhHkjkotbA.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 12872,
+    "local_path": "remote/fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrMdmhHkjkotbA.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap",
+    "raw": "https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap",
+    "status": 200,
+    "content_type": "text/css",
+    "size": 11580,
+    "local_path": "remote/fonts.googleapis.com/fonts-9bb22c6002.css",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/abercrombie.png",
+    "raw": "img/abercrombie.png",
+    "status": 200,
+    "content_type": "image/png",
+    "size": 13844,
+    "local_path": "assets/novus-brooklyn/img/abercrombie.png",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/amtrak.png",
+    "raw": "img/amtrak.png",
+    "status": 200,
+    "content_type": "image/png",
+    "size": 9798,
+    "local_path": "assets/novus-brooklyn/img/amtrak.png",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/burberry.png",
+    "raw": "img/burberry.png",
+    "status": 200,
+    "content_type": "image/png",
+    "size": 5574,
+    "local_path": "assets/novus-brooklyn/img/burberry.png",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/cbre.png",
+    "raw": "img/cbre.png",
+    "status": 200,
+    "content_type": "image/png",
+    "size": 5030,
+    "local_path": "assets/novus-brooklyn/img/cbre.png",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/cushman.png",
+    "raw": "img/cushman.png",
+    "status": 200,
+    "content_type": "image/png",
+    "size": 14237,
+    "local_path": "assets/novus-brooklyn/img/cushman.png",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/dolce-gabbana.png",
+    "raw": "img/dolce-gabbana.png",
+    "status": 200,
+    "content_type": "image/png",
+    "size": 9656,
+    "local_path": "assets/novus-brooklyn/img/dolce-gabbana.png",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/northwell.png",
+    "raw": "img/northwell.png",
+    "status": 200,
+    "content_type": "image/png",
+    "size": 12881,
+    "local_path": "assets/novus-brooklyn/img/northwell.png",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/novus-anti-icing.jpg",
+    "raw": "img/novus-anti-icing.jpg",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 255739,
+    "local_path": "assets/novus-brooklyn/img/novus-anti-icing.jpg",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/novus-de-icing.jpg",
+    "raw": "img/novus-de-icing.jpg",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 229402,
+    "local_path": "assets/novus-brooklyn/img/novus-de-icing.jpg",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/novus-hauling.jpg",
+    "raw": "img/novus-hauling.jpg",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 204840,
+    "local_path": "assets/novus-brooklyn/img/novus-hauling.jpg",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/novus-plowing.jpg",
+    "raw": "img/novus-plowing.jpg",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 255012,
+    "local_path": "assets/novus-brooklyn/img/novus-plowing.jpg",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/novus-sidewalk-clearing.jpg",
+    "raw": "img/novus-sidewalk-clearing.jpg",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 231977,
+    "local_path": "assets/novus-brooklyn/img/novus-sidewalk-clearing.jpg",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/novus-brooklyn/img/novus-sidewalk-equipment.jpg",
+    "raw": "img/novus-sidewalk-equipment.jpg",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 276592,
+    "local_path": "assets/novus-brooklyn/img/novus-sidewalk-equipment.jpg",
+    "note": "ok"
+  }
+]

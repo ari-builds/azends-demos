@@ -1,0 +1,146 @@
+[
+  {
+    "url": "https://azends-demos.vercel.app/surrey-construction-live/",
+    "raw": "index.html",
+    "status": 200,
+    "content_type": "text/html",
+    "size": 72242,
+    "local_path": "index.html",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/img/hero.mp4",
+    "raw": "/img/hero.mp4",
+    "status": 0,
+    "content_type": "",
+    "size": 0,
+    "local_path": null,
+    "note": "error:HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/surrey-construction-live/img/hero.mp4",
+    "raw": "/img/hero.mp4",
+    "status": 200,
+    "content_type": "video/mp4",
+    "size": 1615764,
+    "local_path": "assets/surrey-construction-live/img/hero.mp4",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/img/hero.webp",
+    "raw": "/img/hero.webp",
+    "status": 0,
+    "content_type": "",
+    "size": 0,
+    "local_path": null,
+    "note": "error:HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/surrey-construction-live/img/hero.webp",
+    "raw": "/img/hero.webp",
+    "status": 200,
+    "content_type": "image/webp",
+    "size": 213046,
+    "local_path": "assets/surrey-construction-live/img/hero.webp",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/img/logo.webp",
+    "raw": "/img/logo.webp",
+    "status": 0,
+    "content_type": "",
+    "size": 0,
+    "local_path": null,
+    "note": "error:HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/surrey-construction-live/img/logo.webp",
+    "raw": "/img/logo.webp",
+    "status": 200,
+    "content_type": "image/webp",
+    "size": 16946,
+    "local_path": "assets/surrey-construction-live/img/logo.webp",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsL8ahuQ2e8Smg.woff2",
+    "raw": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsL8ahuQ2e8Smg.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 11736,
+    "local_path": "remote/fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsL8ahuQ2e8Smg.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsI8ahuQ2e8Smg.woff2",
+    "raw": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsI8ahuQ2e8Smg.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 10508,
+    "local_path": "remote/fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsI8ahuQ2e8Smg.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsE8ahuQ2e8Smg.woff2",
+    "raw": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsE8ahuQ2e8Smg.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 22212,
+    "local_path": "remote/fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsE8ahuQ2e8Smg.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsK8ahuQ2e8Smg.woff2",
+    "raw": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsK8ahuQ2e8Smg.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 26644,
+    "local_path": "remote/fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsK8ahuQ2e8Smg.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsJ8ahuQ2e8Smg.woff2",
+    "raw": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsJ8ahuQ2e8Smg.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 89820,
+    "local_path": "remote/fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsJ8ahuQ2e8Smg.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsD8ahuQ2e8Smg.woff2",
+    "raw": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsD8ahuQ2e8Smg.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 17052,
+    "local_path": "remote/fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsD8ahuQ2e8Smg.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsH8ahuQ2e8.woff2",
+    "raw": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsH8ahuQ2e8.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 44916,
+    "local_path": "remote/fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsH8ahuQ2e8.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&display=swap",
+    "raw": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&display=swap",
+    "status": 200,
+    "content_type": "text/css",
+    "size": 12390,
+    "local_path": "remote/fonts.googleapis.com/fonts-c803f2a5f6.css",
+    "note": "ok"
+  },
+  {
+    "url": "https://i.ytimg.com/vi/TyIa4Uic_mg/hqdefault.jpg",
+    "raw": "https://i.ytimg.com/vi/TyIa4Uic_mg/hqdefault.jpg",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 15585,
+    "local_path": "remote/i.ytimg.com/vi/TyIa4Uic_mg/hqdefault.jpg",
+    "note": "ok"
+  }
+]

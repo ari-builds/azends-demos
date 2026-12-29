@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://azends-demos.vercel.app/daniel-pack-007a5127/",
+    "raw": "index.html",
+    "status": 200,
+    "content_type": "text/html",
+    "size": 3295,
+    "local_path": "index.html",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72XzQUpDqW1KX4.woff2",
+    "raw": "https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72XzQUpDqW1KX4.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 33672,
+    "local_path": "remote/fonts.gstatic.com/s/sora/v17/xMQbuFFYT72XzQUpDqW1KX4.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72XzQspDqW1KX7wmA.woff2",
+    "raw": "https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72XzQspDqW1KX7wmA.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 15556,
+    "local_path": "remote/fonts.gstatic.com/s/sora/v17/xMQbuFFYT72XzQspDqW1KX7wmA.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600&display=swap",
+    "raw": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600&display=swap",
+    "status": 200,
+    "content_type": "text/css",
+    "size": 2457,
+    "local_path": "remote/fonts.googleapis.com/fonts-2293a72965.css",
+    "note": "ok"
+  }
+]

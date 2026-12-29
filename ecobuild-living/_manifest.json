@@ -1,0 +1,200 @@
+[
+  {
+    "url": "https://azends-demos.vercel.app/ecobuild-living/",
+    "raw": "index.html",
+    "status": 200,
+    "content_type": "text/html",
+    "size": 97349,
+    "local_path": "index.html",
+    "note": "ok"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/apple-touch-icon.png",
+    "raw": "/apple-touch-icon.png",
+    "status": 0,
+    "content_type": "",
+    "size": 0,
+    "local_path": null,
+    "note": "error:HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/favicon.png",
+    "raw": "/favicon.png",
+    "status": 0,
+    "content_type": "",
+    "size": 0,
+    "local_path": null,
+    "note": "error:HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://azends-demos.vercel.app/icon.svg",
+    "raw": "/icon.svg",
+    "status": 0,
+    "content_type": "",
+    "size": 0,
+    "local_path": null,
+    "note": "error:HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js",
+    "raw": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "size": 670681,
+    "local_path": "remote/cdn.jsdelivr.net/npm/three_0.160.0/build/three.module.min.js",
+    "note": "ok"
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ENLM0AKeKmvf4tDqddMsnHGEvu/hf_20261219_212105_23c3d870-76ed-4f52-b6e1-8cd511223a36.e6f08d3c1245c5b59d5961fbf65c4520cf3310df6f5ddb7228244185e8e61c91.png",
+    "raw": "https://d8j0ntlcm91z4.cloudfront.net/user_3ENLM0AKeKmvf4tDqddMsnHGEvu/hf_20261219_212105_23c3d870-76ed-4f52-b6e1-8cd511223a36.e6f08d3c1245c5b59d5961fbf65c4520cf3310df6f5ddb7228244185e8e61c91.png",
+    "status": 200,
+    "content_type": "image/png",
+    "size": 8152051,
+    "local_path": "remote/d8j0ntlcm91z4.cloudfront.net/user_3ENLM0AKeKmvf4tDqddMsnHGEvu/hf_20261219_212105_23c3d870-76ed-4f52-b6e1-8cd511223a36.e6f08d3c1245c5b59d5961fbf65c4520cf3310df6f5ddb7228244185e8e61c91.png",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DaRvzig.woff2",
+    "raw": "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DaRvzig.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 20184,
+    "local_path": "remote/fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DaRvzig.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4q9DaRvziissg.woff2",
+    "raw": "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4q9DaRvziissg.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "size": 10228,
+    "local_path": "remote/fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4q9DaRvziissg.woff2",
+    "note": "ok"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600&display=swap",
+    "raw": "https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600&display=swap",
+    "status": 200,
+    "content_type": "text/css",
+    "size": 3348,
+    "local_path": "remote/fonts.googleapis.com/fonts-ffc9884484.css",
+    "note": "ok"
+  },
+  {
+    "url": "https://images.pexels.com/photos/323781/pexels-photo-323781.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "raw": "https://images.pexels.com/photos/323781/pexels-photo-323781.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 314661,
+    "local_path": "remote/images.pexels.com/photos/323781/pexels-photo-323781-a8ec82.jpeg",
+    "note": "ok"
+  },
+  {
+    "url": "https://images.pexels.com/photos/33166093/pexels-photo-33166093.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "raw": "https://images.pexels.com/photos/33166093/pexels-photo-33166093.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 370925,
+    "local_path": "remote/images.pexels.com/photos/33166093/pexels-photo-33166093-a8ec82.jpeg",
+    "note": "ok"
+  },
+  {
+    "url": "https://images.pexels.com/photos/34053427/pexels-photo-34053427.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "raw": "https://images.pexels.com/photos/34053427/pexels-photo-34053427.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 1090628,
+    "local_path": "remote/images.pexels.com/photos/34053427/pexels-photo-34053427-a8ec82.jpeg",
+    "note": "ok"
+  },
+  {
+    "url": "https://images.pexels.com/photos/35264654/pexels-photo-35264654.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "raw": "https://images.pexels.com/photos/35264654/pexels-photo-35264654.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 229559,
+    "local_path": "remote/images.pexels.com/photos/35264654/pexels-photo-35264654-185e0d.jpeg",
+    "note": "ok"
+  },
+  {
+    "url": "https://images.pexels.com/photos/7836571/pexels-photo-7836571.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "raw": "https://images.pexels.com/photos/7836571/pexels-photo-7836571.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 250705,
+    "local_path": "remote/images.pexels.com/photos/7836571/pexels-photo-7836571-a8ec82.jpeg",
+    "note": "ok"
+  },
+  {
+    "url": "https://images.pexels.com/photos/8112303/pexels-photo-8112303.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "raw": "https://images.pexels.com/photos/8112303/pexels-photo-8112303.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 694128,
+    "local_path": "remote/images.pexels.com/photos/8112303/pexels-photo-8112303-a8ec82.jpeg",
+    "note": "ok"
+  },
+  {
+    "url": "https://images.pexels.com/photos/8112838/pexels-photo-8112838.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "raw": "https://images.pexels.com/photos/8112838/pexels-photo-8112838.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 842517,
+    "local_path": "remote/images.pexels.com/photos/8112838/pexels-photo-8112838-a8ec82.jpeg",
+    "note": "ok"
+  },
+  {
+    "url": "https://images.pexels.com/photos/8470031/pexels-photo-8470031.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "raw": "https://images.pexels.com/photos/8470031/pexels-photo-8470031.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 96052,
+    "local_path": "remote/images.pexels.com/photos/8470031/pexels-photo-8470031-185e0d.jpeg",
+    "note": "ok"
+  },
+  {
+    "url": "https://images.pexels.com/photos/8730072/pexels-photo-8730072.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "raw": "https://images.pexels.com/photos/8730072/pexels-photo-8730072.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 465728,
+    "local_path": "remote/images.pexels.com/photos/8730072/pexels-photo-8730072-185e0d.jpeg",
+    "note": "ok"
+  },
+  {
+    "url": "https://images.pexels.com/videos/6008088/pexels-photo-6008088.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+    "raw": "https://images.pexels.com/videos/6008088/pexels-photo-6008088.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 75101,
+    "local_path": "remote/images.pexels.com/videos/6008088/pexels-photo-6008088-cf0680.jpeg",
+    "note": "ok"
+  },
+  {
+    "url": "https://images.pexels.com/videos/6008088/pexels-photo-6008088.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    "raw": "https://images.pexels.com/videos/6008088/pexels-photo-6008088.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "size": 168000,
+    "local_path": "remote/images.pexels.com/videos/6008088/pexels-photo-6008088-c732ae.jpeg",
+    "note": "ok"
+  },
+  {
+    "url": "https://videos.pexels.com/video-files/6008088/6008088-hd_1366_720_24fps.mp4",
+    "raw": "https://videos.pexels.com/video-files/6008088/6008088-hd_1366_720_24fps.mp4",
+    "status": 200,
+    "content_type": "video/mp4",
+    "size": 2353060,
+    "local_path": "remote/videos.pexels.com/video-files/6008088/6008088-hd_1366_720_24fps.mp4",
+    "note": "ok"
+  },
+  {
+    "url": "https://videos.pexels.com/video-files/6008088/6008088-uhd_2732_1440_24fps.mp4",
+    "raw": "https://videos.pexels.com/video-files/6008088/6008088-uhd_2732_1440_24fps.mp4",
+    "status": 200,
+    "content_type": "video/mp4",
+    "size": 11395969,
+    "local_path": "remote/videos.pexels.com/video-files/6008088/6008088-uhd_2732_1440_24fps.mp4",
+    "note": "ok"
+  }
+]

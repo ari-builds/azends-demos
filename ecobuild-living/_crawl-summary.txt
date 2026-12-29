@@ -1,0 +1,5 @@
+Source: https://azends-demos.vercel.app/ecobuild-living/
+Captured: 2026-12-29
+Files saved: 19
+Skipped/failed: 3
+Total bytes: 27300874 (27.30 MB)

@@ -1,0 +1,5 @@
+Source: https://azends-demos.vercel.app/mcleods-hdekz4tsxt/
+Captured: 2026-12-29
+Files saved: 52
+Skipped/failed: 0
+Total bytes: 21632244 (21.63 MB)
